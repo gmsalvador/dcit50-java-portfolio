@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Lab02-OOP-Book/Book.java/Book.java.iml" filepath="$PROJECT_DIR$/Lab02-OOP-Book/Book.java/Book.java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lab01-Java-Review/Lab01-Java-Review.iml" filepath="$PROJECT_DIR$/Lab01-Java-Review/Lab01-Java-Review.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lab03-04-CoffeeShop/Lab03-04-CoffeeShop.iml" filepath="$PROJECT_DIR$/Lab03-04-CoffeeShop/Lab03-04-CoffeeShop.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lab05-Inheritance/Lab05-Inheritance.iml" filepath="$PROJECT_DIR$/Lab05-Inheritance/Lab05-Inheritance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lab06-Abstraction/Lab06-Abstraction.iml" filepath="$PROJECT_DIR$/Lab06-Abstraction/Lab06-Abstraction.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lab07-Order-Management/Lab07-Order-Management.iml" filepath="$PROJECT_DIR$/Lab07-Order-Management/Lab07-Order-Management.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lab02-OOP-Book/Mybooklist.java/Mybooklist.java.iml" filepath="$PROJECT_DIR$/Lab02-OOP-Book/Mybooklist.java/Mybooklist.java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/dcit50-java-portfolio.iml" filepath="$PROJECT_DIR$/.idea/dcit50-java-portfolio.iml" />
+    </modules>
+  </component>
+</project>
